@@ -2,13 +2,13 @@ package dev.echocraft;
 
 import javax.sound.sampled.AudioInputStream;
 import javax.sound.sampled.AudioSystem;
-import javax.sound.sampled.Clip;
+import javax.sound.sampled.Clip;\nimport javax.sound.sampled.FloatControl;
 import java.nio.file.Path;
 
 public final class AudioEngine {
     private static final Clip[] clips = new Clip[5];
     private static final String[] names = new String[5];
-    private static String status = "No audio imported";
+    private static String status = "No audio imported";\n    private static float volume = 0.8f;
 
     private AudioEngine() {}
 
