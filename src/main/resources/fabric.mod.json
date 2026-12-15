@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "echocraft",
+  "version": "${version}",
+  "name": "Echo-Craft",
+  "description": "A client-side audio workspace for Minecraft: organize sound cues and build your own in-game audio workflow.",
+  "authors": ["marhamsiddiqui2016-del"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.echocraft.EchoCraftClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
